@@ -7,7 +7,9 @@ Projekt obejmuje stworzenie plansz informacyjnych dot. planet Układu Słoneczne
 
 Plansze zostaną rozstawione począwszy od wysokości mostu w Tczewie aż do ostatniego skrzyżowania ul. Nabrzeżnej z ul. Ceglarską na Czyżykowie.
 
+Mapa:
 https://www.google.com/maps/d/edit?mid=1y2hr-axV_vXoagp0V3W5TYJvmRDBluPA&ll=54.0837771747388%2C18.80712214999994&z=15
+
 
 Na planszach zostanie przedstawione informacje: 
 - podstawowa informacja dotycząca obiektu, 

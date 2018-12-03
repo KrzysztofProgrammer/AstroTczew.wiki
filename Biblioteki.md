@@ -12,3 +12,5 @@ https://threejs.org/
 Augmented Reality tutroial
 https://marmelab.com/blog/2017/06/19/augmented-reality-html5.html
 
+Kalkulator do obliczeń skali:
+https://docs.google.com/spreadsheets/d/e/2PACX-1vTSPhNmrthiWAHlRdLOhB1O6F-KLQozKEpKKFeGhFukpb8N3PKu2_vySZcE-WBmOfolpwB9IM8kDj7p/pubhtml

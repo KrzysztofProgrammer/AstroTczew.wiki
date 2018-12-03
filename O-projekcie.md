@@ -23,7 +23,7 @@ Ogólny wygląd - ciemne tło, jasne litery.
 Zawiera podstawowe informacje o planecie, ciekawostki oraz odnośniki do dodatkowych informacji dot. tematyki, dane sponsorów oraz sekcję konkursową.
 
 ## Aplikacja na telefon mobilny
-Po jej pobraniu można będzie odbyć wirtualną podróż do planety poprzez zeskanowanie kodu QR z planszy. Możliwe wykorzystanie bibliotek Augmented Reality do zobrazowania planety (dynamiczna animacja).
+Po jej pobraniu można będzie odbyć wirtualną podróż do planety poprzez zeskanowanie kodu QR z planszy. Możliwe wykorzystanie bibliotek Augmented Reality do zobrazowania planety (dynamiczna animacja na tle planszy informacyjnej).
 
 ## Ścieżka dydaktyczna
 Plansze wykonane będą z blachy nierdzewnej o rozmiarze minimum 15x15cm i grubości 2mm z informacjami wygrawerowanymi laserem. Plansze zostaną osadzone na słupkach wkopanych w ziemię.

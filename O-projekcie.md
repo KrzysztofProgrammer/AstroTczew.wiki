@@ -44,3 +44,6 @@ Wybór najlepszego opowiadania odbędzie się na podstawie głosowania interneto
 Zaangażowanie uczniów oraz nauczycieli spowoduje zwiększenie efektu edukacyjnego. Możliwość głosowania na najlepsze opowiadanie zaktywizuje całe klasy oraz znajomych autora opowiadania. 
 
 W przypadku, gdy zostaną wyznaczone nagrody - efekt powinien być masowy.
+
+
+"Czasem niebezpiecznie jest wyjść z domu, gdy staniesz na drodze, nigdy nie wiadomo, dokąd cię nogi poniosą" J.R.R. Tolkien – Drużyna Pierścienia

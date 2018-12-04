@@ -1,0 +1,1 @@
+"Czasem niebezpiecznie jest wyjść z domu, gdy staniesz na drodze, nigdy nie wiadomo, dokąd cię nogi poniosą" J.R.R. Tolkien – Drużyna Pierścienia

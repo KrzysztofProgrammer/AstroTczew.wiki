@@ -4,19 +4,18 @@ Z uwagi na wymagania Budżetu Obywatelskiego przedstawiony projekt został okroj
 
 “Ścieżka edukacyjna – Układ Słoneczny”
 
-Wymogi formalne
+# Wymogi formalne
 
 Dotyczy okręgu IX ( ul. Bulwar  Wiślany)
 
-
-1) Zadanie inwestycyjne: jednorazowy wydatek umożliwiający stworzenie ścieżki edykacyjnej
-2) Dostępność  - wszyscy mieszkańcy Tczewa mają dostęp do pozycji ścieżki
-3) Realizacja ścieżki jest możliwa do zakończenia w 2018r.
-4) Zgodność z prawem – w proponowanej lokalizacji znajduje się już ścieżka dydaktyczna z dziedziny biologii. 
-5) kompetencje gminy – edukacja
-6) kryterium gospodarności – cele zrealizowane racjonalnie 
-7) możliwość do realizacji na podstawie norm i przepisów – NIEZBĘDNA OPINIA
-8) teren będący własnością miasta Tczewa lub  innych. 
+1. Zadanie inwestycyjne: jednorazowy wydatek umożliwiający stworzenie ścieżki edykacyjnej
+2. Dostępność  - wszyscy mieszkańcy Tczewa mają dostęp do pozycji ścieżki
+3. Realizacja ścieżki jest możliwa do zakończenia w 2018r.
+4. Zgodność z prawem – w proponowanej lokalizacji znajduje się już ścieżka dydaktyczna z dziedziny biologii.
+5. kompetencje gminy – edukacja
+6. kryterium gospodarności – cele zrealizowane racjonalnie 
+7. możliwość do realizacji na podstawie norm i przepisów – NIEZBĘDNA OPINIA
+8. teren będący własnością miasta Tczewa lub  innych. 
 
 DZIAŁKI na podstawie http://mtczew.e-mapa.net/
 
@@ -27,13 +26,18 @@ DZIAŁKI na podstawie http://mtczew.e-mapa.net/
  * 312/2 - przy skrzyżowaniu ul. Nabrzeżnej oraz ul. Gen Henryka Dąbrowskiego (URAN)
  * 376 - skrzyżowanie ul. Ceglarską (NEPTUN)
 
-9) teren nie jest przeznaczony na sprzedaż ze względu na strategiczne rekreacyjne zagospodarowanie Bulwaru oraz terenów skarpy nad rzeką.
+9. teren nie jest przeznaczony na sprzedaż ze względu na strategiczne rekreacyjne zagospodarowanie Bulwaru oraz terenów skarpy nad rzeką.
 
-10) Kwota nie przekracza wartości BO przeznaczonego na dany okręg:
+10. Kwota nie przekracza wartości BO przeznaczonego na dany okręg: 127'000 zł
 
-11) Na wszystkie koszty składają się:
-    • zamówienie tablic
-    • zamówienie stojaków pod tablice – rury + mocowanie tablic
-    • montaż (wkopanie stojaków, zabetonowanie )
-    • instalacja tablic
+11. Na wszystkie koszty składają się:
+ * projekt tablic planet
+ * projekt tablicy Słońca
+ * projekt tablic informacyjnych
 
+ * zamówienie tablic
+ * zamówienie stojaków pod tablice – rury + mocowanie tablic
+ * montaż (wkopanie stojaków, zabetonowanie )
+ * instalacja tablic
+
+Na tablicach znajdzie się informacja o stronie WWW z szerszymi informacjami dot. projektu. Aby można było to zrealizować należy uzyskać od Miasta Tczew wsparcie w postaci miejsca na serwerze oraz pomoc w utrzymaniu domeny internetowej.

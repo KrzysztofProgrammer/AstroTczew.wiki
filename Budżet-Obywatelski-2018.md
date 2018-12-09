@@ -16,6 +16,9 @@ Tablice informacyjne będą zawierały podstawowe informacje oraz zachętę do s
 Wszystkie elementy modelu Układu Słonecznego zostaną opatrzone informacją o stronie internetowej projektu utrzymywanej przez miasto Tczew. Strona zawierać będzie informacje o planecie, ciekawostki oraz odnośniki do dodatkowych informacji związanych z tematyką. Wykonanie strony nie wchodzi w zakres projektu Budżetu Obywatelskiego.
 
 
+Układ ścieżki dydaktycznej na mapie: https://www.google.com/maps/d/viewer?mid=1y2hr-axV_vXoagp0V3W5TYJvmRDBluPA&ll=54.083777174738806%2C18.80712214999994&z=15
+
+Przykładowa plansza: 
 
 # Wymogi formalne
 

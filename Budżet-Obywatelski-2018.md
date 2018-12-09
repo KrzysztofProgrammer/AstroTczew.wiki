@@ -1,6 +1,6 @@
 Z uwagi na wymagania Budżetu Obywatelskiego przedstawiony projekt został okrojony do realizacji ścieżki edukacyjnej w postaci tablic.
 
-* Wniosek 
+# Wniosek 
 
 “Ścieżka edukacyjna – Układ Słoneczny”
 
@@ -17,11 +17,16 @@ Dotyczy okręgu IX ( ul. Bulwar  Wiślany)
 6) kryterium gospodarności – cele zrealizowane racjonalnie 
 7) możliwość do realizacji na podstawie norm i przepisów – NIEZBĘDNA OPINIA
 8) teren będący własnością miasta Tczewa lub  innych. 
-DZIAŁKI:
-    • 165 – skarpa drogi prowadzącej na most (SŁOŃCE oraz tablica informacyjna)
-    • 266/3 – Bulwar Nadwiślański (MERKURY, WENUS, ZIEMIA, MARS)
-    • 732/2 oraz 752/2 oraz 730 oraz 312/2 (przy ul. Nabrzeżnej) oraz 373 oraz 374 oraz 
-    • 376 - skrzyżowanie ul. Ceglarską
+
+DZIAŁKI na podstawie http://mtczew.e-mapa.net/
+
+ * 165 – skarpa drogi prowadzącej na most (SŁOŃCE oraz tablica informacyjna)
+ * 266/3 – Bulwar Nadwiślański (MERKURY, WENUS, ZIEMIA, MARS)
+ * 749/6 - skrzyżowanie ścieżek z informacjami historycznymi oraz równoległej do Wisły (JOWISZ)
+ * 752/2 - przy budynku przystani rzecznej (SATURN)
+ * 312/2 - przy skrzyżowaniu ul. Nabrzeżnej oraz ul. Gen Henryka Dąbrowskiego (URAN)
+ * 376 - skrzyżowanie ul. Ceglarską (NEPTUN)
+
 9) teren nie jest przeznaczony na sprzedaż ze względu na strategiczne rekreacyjne zagospodarowanie Bulwaru oraz terenów skarpy nad rzeką.
 
 10) Kwota nie przekracza wartości BO przeznaczonego na dany okręg:

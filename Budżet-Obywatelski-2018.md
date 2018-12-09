@@ -18,7 +18,10 @@ Wszystkie elementy modelu Układu Słonecznego zostaną opatrzone informacją o 
 
 Układ ścieżki dydaktycznej na mapie: https://www.google.com/maps/d/viewer?mid=1y2hr-axV_vXoagp0V3W5TYJvmRDBluPA&ll=54.083777174738806%2C18.80712214999994&z=15
 
-Przykładowa plansza: 
+Przykładowa plansza: https://github.com/KrzysztofProgrammer/AstroTczew/blob/master/plansze/30x30-Jowisz.svg
+
+Bliźniaczy projekt w Górach Izerskich: http://www.astro.uni.wroc.pl/astroizery/planety/planety.html
+
 
 # Wymogi formalne
 

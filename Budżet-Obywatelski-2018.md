@@ -7,7 +7,7 @@ Z uwagi na wymagania BO przedstawiony projekt należy okroić do części inwest
 
 # Opis projektu
 
-https://github.com/KrzysztofProgrammer/AstroTczew/wiki/%C5%9Acie%C5%BCka-dydaktyczna
+[Opis ścieżki dydaktycznej](https://github.com/KrzysztofProgrammer/AstroTczew/wiki/%C5%9Acie%C5%BCka-dydaktyczna)
 
 # Wymogi formalne
 

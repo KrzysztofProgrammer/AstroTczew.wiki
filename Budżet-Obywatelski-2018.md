@@ -14,8 +14,8 @@ https://github.com/KrzysztofProgrammer/AstroTczew/wiki/%C5%9Acie%C5%BCka-dydakty
 Dotyczy okręgu I oraz II ( ul. Bulwar  Wiślany oraz ul. Nadbrzeżna)
 
 1. Zadanie inwestycyjne: jednorazowy wydatek umożliwiający stworzenie ścieżki edykacyjnej
-2. Dostępność  - wszyscy mieszkańcy Tczewa mają dostęp do elementów ścieżki
-3. Realizacja ścieżki jest możliwa do zakończenia w 2018r.
+2. Dostępność - wszyscy mieszkańcy Tczewa mają dostęp do elementów ścieżki
+3. Realizacja ścieżki jest możliwa do zakończenia w 2019r.
 4. Zgodność z prawem – w proponowanej lokalizacji znajduje się już ścieżka dydaktyczna z dziedziny biologii.
 5. kompetencje gminy – edukacja
 6. kryterium gospodarności – cele zrealizowane racjonalnie 

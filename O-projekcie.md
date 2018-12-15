@@ -31,7 +31,7 @@ Po jej pobraniu można będzie odbyć wirtualną podróż do planety poprzez zes
 Plansze wykonane będą z blachy nierdzewnej o rozmiarze 30x30cm i grubości 2mm z informacjami wygrawerowanymi laserem. Plansze zostaną osadzone na słupkach wkopanych w ziemię.
 Plansze mogą zawierać informacje o fundatorach.
 
-Szersze informacje zostały opisane na stronie [Opis ścieżki dydaktycznej](https://github.com/KrzysztofProgrammer/AstroTczew/wiki/%C5%9Acie%C5%BCka-dydaktyczna)
+Szersze informacje zostały opisane na stronie [Opis ścieżki dydaktycznej](https://github.com/KrzysztofProgrammer/AstroTczew/wiki/Opis-%C5%9Bcie%C5%BCki-dydaktycznej)
 
 
 ## Projekt edukacyjny

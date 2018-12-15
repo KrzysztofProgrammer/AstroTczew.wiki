@@ -13,14 +13,15 @@ Z uwagi na wymagania BO przedstawiony projekt należy okroić do części inwest
 
 Dotyczy okręgu I oraz II ( ul. Bulwar  Wiślany oraz ul. Nadbrzeżna)
 
-1. Zadanie inwestycyjne: jednorazowy wydatek umożliwiający stworzenie ścieżki edykacyjnej
+1. Zadanie inwestycyjne: jednorazowy wydatek umożliwiający stworzenie ścieżki edukacyjnej
 2. Dostępność - wszyscy mieszkańcy Tczewa mają dostęp do elementów ścieżki
 3. Realizacja ścieżki jest możliwa do zakończenia w 2019r.
 4. Zgodność z prawem – w proponowanej lokalizacji znajduje się już ścieżka dydaktyczna z dziedziny biologii.
 5. kompetencje gminy – edukacja
 6. kryterium gospodarności – cele zrealizowane racjonalnie 
-7. możliwość do realizacji na podstawie norm i przepisów – *NIEZBĘDNA OPINIA* związana z budową elementów małej architektury
-8. teren jest własnością miasta Tczewa lub gminy:
+7. możliwość do realizacji na podstawie norm i przepisów – projekt jest elementem małej architektury. Wymagane jest "zgłoszenie zamiaru budowy bądź wykonania robót budowlanych". Niezbędne będzie dostarczenie projektu zagospodarowania działki lub terenu, wykonanego przez projektanta posiadającego wymagane uprawnienia budowlane. Źródło: https://oprawiebudowlanym.pl/2015/07/zgoszenie-zamiaru-budowy-badz-wykonania.html
+
+8. Teren jest własnością miasta Tczewa lub gminy:
 
 DZIAŁKI na podstawie http://mtczew.e-mapa.net/
 

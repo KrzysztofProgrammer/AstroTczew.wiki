@@ -1,6 +1,12 @@
-Z uwagi na wymagania Budżetu Obywatelskiego przedstawiony projekt został okrojony do realizacji ścieżki dydaktycznej w postaci tablic.
+Regulamin Budżetu Obywatelskiego https://bo.tczew.pl/?cat=113 zakłada realizację projektu w obrębie tylko jednego okręgu.
 
-# Opis projektu - Wniosek
+Proponowana scieżka dydaktyczna nad Wisłą przebiega w obrębie okręgów I oraz II, z tego powodu nie może zostać zrealizowana poprzez wykorzystanie finansowania w oparciu o Budżet Obywatelski.
+
+Z uwagi na wymagania BO przedstawiony projekt należy okroić do części inwestycyjnej - czyli do realizacji samej ścieżki dydaktycznej.
+
+
+
+# Opis projektu
 
 Ścieżka edukacyjna – Układ Słoneczny
 
@@ -35,6 +41,7 @@ Dotyczy okręgu IX ( ul. Bulwar  Wiślany)
 6. kryterium gospodarności – cele zrealizowane racjonalnie 
 7. możliwość do realizacji na podstawie norm i przepisów – NIEZBĘDNA OPINIA
 8. teren będący własnością miasta Tczewa lub  innych. 
+
 
 DZIAŁKI na podstawie http://mtczew.e-mapa.net/
 

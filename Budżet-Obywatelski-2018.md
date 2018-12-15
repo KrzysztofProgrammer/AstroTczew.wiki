@@ -50,6 +50,7 @@ Szacowany koszt powinien być niższy niż 10 tyś zł brutto.
   * szacowane 900 zł za tablicę z planetami, spawanie, wkopanie
   * Słońce z uwagi na wielkość i ilość materiału około 1200 zł
   * Dwie tablice informacyjne po 400 zł/szt. 
-UWAGA - z w/w kosztów na chwilę obecną pewna jest kwota za grawer laserem tablic z planetami.
+
+*UWAGA* - z w/w kosztów na chwilę obecną pewna jest kwota za grawer laserem tablic z planetami.
 
 Na tablicach znajdzie się informacja o stronie WWW z szerszymi informacjami dot. projektu. Aby można było to zrealizować należy uzyskać od Miasta Tczew wsparcie w postaci miejsca na serwerze oraz pomoc w utrzymaniu domeny internetowej.

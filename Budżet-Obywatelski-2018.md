@@ -5,16 +5,16 @@ Proponowana scieżka dydaktyczna nad Wisłą przebiega w obrębie okręgów I or
 Z uwagi na wymagania BO przedstawiony projekt należy okroić do części inwestycyjnej - czyli do realizacji samej ścieżki dydaktycznej.
 
 
-
 # Opis projektu
 
+https://github.com/KrzysztofProgrammer/AstroTczew/wiki/%C5%9Acie%C5%BCka-dydaktyczna
 
 # Wymogi formalne
 
-Dotyczy okręgu IX ( ul. Bulwar  Wiślany)
+Dotyczy okręgu I oraz II ( ul. Bulwar  Wiślany oraz ul. Nadbrzeżna)
 
 1. Zadanie inwestycyjne: jednorazowy wydatek umożliwiający stworzenie ścieżki edykacyjnej
-2. Dostępność  - wszyscy mieszkańcy Tczewa mają dostęp do pozycji ścieżki
+2. Dostępność  - wszyscy mieszkańcy Tczewa mają dostęp do elementów ścieżki
 3. Realizacja ścieżki jest możliwa do zakończenia w 2018r.
 4. Zgodność z prawem – w proponowanej lokalizacji znajduje się już ścieżka dydaktyczna z dziedziny biologii.
 5. kompetencje gminy – edukacja

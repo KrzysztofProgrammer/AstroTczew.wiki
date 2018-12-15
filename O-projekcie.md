@@ -28,11 +28,11 @@ Zawiera podstawowe informacje o planecie, ciekawostki oraz odnośniki do dodatko
 Po jej pobraniu można będzie odbyć wirtualną podróż do planety poprzez zeskanowanie kodu QR z planszy. Możliwe wykorzystanie bibliotek Augmented Reality do zobrazowania planety (dynamiczna animacja na tle planszy informacyjnej).
 
 ## Ścieżka dydaktyczna
-Plansze wykonane będą z blachy nierdzewnej o rozmiarze minimum 15x15cm i grubości 2mm z informacjami wygrawerowanymi laserem. Plansze zostaną osadzone na słupkach wkopanych w ziemię.
-
-Słońce może zostać przedstawione w postaci obelisku będącego jednocześnie gnomonem (zegarem słonecznym).
-
+Plansze wykonane będą z blachy nierdzewnej o rozmiarze 30x30cm i grubości 2mm z informacjami wygrawerowanymi laserem. Plansze zostaną osadzone na słupkach wkopanych w ziemię.
 Plansze mogą zawierać informacje o fundatorach.
+
+Szersze informacje zostały opisane na stronie [Opis ścieżki dydaktycznej](https://github.com/KrzysztofProgrammer/AstroTczew/wiki/%C5%9Acie%C5%BCka-dydaktyczna)
+
 
 ## Projekt edukacyjny
 

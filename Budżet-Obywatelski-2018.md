@@ -1,4 +1,4 @@
-Z uwagi na wymagania Budżetu Obywatelskiego przedstawiony projekt został okrojony do realizacji ścieżki edukacyjnej w postaci tablic.
+Z uwagi na wymagania Budżetu Obywatelskiego przedstawiony projekt został okrojony do realizacji ścieżki dydaktycznej w postaci tablic.
 
 # Opis projektu - Wniosek
 

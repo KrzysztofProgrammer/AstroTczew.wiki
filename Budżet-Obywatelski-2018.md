@@ -19,9 +19,8 @@ Dotyczy okręgu I oraz II ( ul. Bulwar  Wiślany oraz ul. Nadbrzeżna)
 4. Zgodność z prawem – w proponowanej lokalizacji znajduje się już ścieżka dydaktyczna z dziedziny biologii.
 5. kompetencje gminy – edukacja
 6. kryterium gospodarności – cele zrealizowane racjonalnie 
-7. możliwość do realizacji na podstawie norm i przepisów – NIEZBĘDNA OPINIA
-8. teren będący własnością miasta Tczewa lub  innych. 
-
+7. możliwość do realizacji na podstawie norm i przepisów – *NIEZBĘDNA OPINIA* związana z budową elementów małej architektury
+8. teren jest własnością miasta Tczewa lub gminy:
 
 DZIAŁKI na podstawie http://mtczew.e-mapa.net/
 
@@ -34,16 +33,23 @@ DZIAŁKI na podstawie http://mtczew.e-mapa.net/
 
 9. teren nie jest przeznaczony na sprzedaż ze względu na strategiczne rekreacyjne zagospodarowanie Bulwaru oraz terenów skarpy nad rzeką.
 
-10. Kwota nie przekracza wartości BO przeznaczonego na dany okręg: 127'000 zł
+10. Kwota nie przekracza wartości BO przeznaczonego na dany okręg:  I (210 000 zł), II (230 000 zł)
+
+Kosztorys nie jest w chwili obecnej gotowy. Pkt. 11 zawiera składowe projektu.
 
 11. Na wszystkie koszty składają się:
- * projekt tablic planet
- * projekt tablicy Słońca
- * projekt tablic informacyjnych
+ * projekt tablic planet   - zrobiony (wolontariat)
+ * projekt tablicy Słońca  - faza koncepcji (wolontariat)
+ * projekt tablic informacyjnych  - faza koncepcji (wolontariat)
 
- * zamówienie tablic
- * zamówienie stojaków pod tablice – rury + mocowanie tablic
- * montaż (wkopanie stojaków, zabetonowanie )
- * instalacja tablic
+ * zamówienie tablic   (wycena 420 zł /szt. - grawer laserem na satynowanej blasze nierdzewnej 30x30cm)
+ * zamówienie stojaków pod tablice – rury + mocowanie tablic  (wycena 100zł za rurę z mocowaniem + usługa spawania)
+ * montaż, instalacja tablic (wkopanie stojaków, zabetonowanie)  (brak wyceny)
+
+Szacowany koszt powinien być niższy niż 10 tyś zł brutto. 
+  * szacowane 900 zł za tablicę z planetami, spawanie, wkopanie
+  * Słońce z uwagi na wielkość i ilość materiału około 1200 zł
+  * Dwie tablice informacyjne po 400 zł/szt. 
+UWAGA - z w/w kosztów na chwilę obecną pewna jest kwota za grawer laserem tablic z planetami.
 
 Na tablicach znajdzie się informacja o stronie WWW z szerszymi informacjami dot. projektu. Aby można było to zrealizować należy uzyskać od Miasta Tczew wsparcie w postaci miejsca na serwerze oraz pomoc w utrzymaniu domeny internetowej.

@@ -1,6 +1,4 @@
-# Opis projektu
-
-Ścieżka edukacyjna – Układ Słoneczny
+# Ścieżka dydaktyczna – Układ Słoneczny
 
 Projekt ścieżki dydaktycznej ma za zadanie przybliżenie skali Układu Słonecznego, zrozumienie jego wielkości, poznanie najbliższego sąsiedztwa kosmicznego Ziemi i zainteresowanie tematyką osób spacerujących wzdłuż wybrzeża Wisły. Obiekty tego typu na całym świecie są inspiracją osób, które w przyszłości przyczyniają się do rozwoju nauki.
 Ścieżka jest kolejnym krokiem w celu zwiększenia atrakcyjności naszego miasta. Książki nie są w stanie oddać skali, można to uczynić jedynie w terenie. Tczew dysponuje ponad dwoma kilometrami dostępnego dla spacerujących nabrzeża. Ścieżka zaktywizuje całą dostępną długość.

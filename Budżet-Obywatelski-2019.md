@@ -43,15 +43,16 @@ Kosztorys nie jest w chwili obecnej gotowy. Pkt. 11 zawiera składowe projektu.
  * projekt tablicy Słońca  - faza koncepcji (wolontariat)
  * projekt tablic informacyjnych  - faza koncepcji (wolontariat)
 
- * zamówienie tablic   (wycena 420 zł /szt. - grawer laserem na satynowanej blasze nierdzewnej 30x30cm)
- * zamówienie stojaków pod tablice – rury + mocowanie tablic  (wycena 100zł za rurę z mocowaniem + usługa spawania)
- * montaż, instalacja tablic (wkopanie stojaków, zabetonowanie)  (brak wyceny)
+ * zamówienie tablic   (wycena netto 490 zł/szt. - grawer laserem na satynowanej blasze nierdzewnej 30x30cm)
+ * zamówienie stojaków pod tablice w formie rury nierdzewnej polerowanej fi 42mm, 1,5metra (wycena 90zł netto/sztukę)
+ * montaż, instalacja tablic (wkopanie stojaków, zabetonowanie)  (50 zł netto/szt. - beton)
+
 
 Szacowany koszt powinien być niższy niż 10 tyś zł brutto. 
-  * szacowane 900 zł za tablicę z planetami, spawanie, wkopanie
-  * Słońce z uwagi na wielkość i ilość materiału około 1200 zł
-  * Dwie tablice informacyjne po 400 zł/szt. 
+  * szacowane 900 zł brutto za tablicę z planetami, spawanie, wkopanie
+  * Słońce z uwagi na wielkość i ilość materiału około 1200 zł brutto 
+  * Dwie tablice informacyjne po 400 zł/szt - kwota może się zmienić.
 
-*UWAGA* - z w/w kosztów na chwilę obecną pewna jest kwota za grawer laserem tablic z planetami.
+*UWAGA* - z w/w kosztów na chwilę obecną pewna jest kwota za tablice z planetami.
 
 Na tablicach znajdzie się informacja o stronie WWW z szerszymi informacjami dot. projektu. Aby można było to zrealizować należy uzyskać od Miasta Tczew wsparcie w postaci miejsca na serwerze oraz pomoc w utrzymaniu domeny internetowej.

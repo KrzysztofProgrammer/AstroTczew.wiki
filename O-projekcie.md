@@ -11,7 +11,7 @@ Mapa:
 https://www.google.com/maps/d/edit?mid=1y2hr-axV_vXoagp0V3W5TYJvmRDBluPA&ll=54.0837771747388%2C18.80712214999994&z=15
 
 
-Na planszach zostanie przedstawione informacje: 
+Na planszach zostaną przedstawione informacje: 
 - podstawowa informacja dotycząca obiektu, 
 - jego wizualizacja w skali, 
 - informacje o  odległościach następnego obiektu i poprzedniego

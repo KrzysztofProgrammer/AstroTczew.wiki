@@ -9,12 +9,11 @@ Pierwszy obiekt – Słońce - zostanie umieszczony przy Bulwarze Nadwiślański
 
 ## Realizacja
 
-Tablice opisujące planety zostaną wykonane z 2mm blachy nierdzewnej w technice grawerowania laserowego o wymiarach 30 x 30 cm. Umieszczone zostaną na wysokości około 100-150 cm nad ziemią przy użyciu estetycznych słupków ze stali nierdzewnej wkopanych w ziemię. Wysokość umieszczenia tablicy powinna pozwolić na ergonomiczną obsługę aplikacji na telefon komórkowy, która rozpozna tablicę i w jej miejsce umieści animację planety z dodatkowymi informacjami. Aplikacja na telefon komórkowy jest niezależnym projektem.
+Tablice opisujące planety zostaną wykonane z 2mm blachy nierdzewnej w technice grawerowania laserowego o wymiarach 30 x 30 cm. Umieszczone zostaną na wysokości około 80 cm nad ziemią przy użyciu estetycznych słupków (średnica 42mm) z polerowanej stali nierdzewnej wkopanych w ziemię. Wysokość umieszczenia tablicy powinna pozwolić na ergonomiczną obsługę aplikacji na telefon komórkowy, która rozpozna tablicę i w jej miejsce umieści animację planety z dodatkowymi informacjami. Aplikacja na telefon komórkowy jest niezależnym projektem.
 
 Tablice informacyjne będą zawierały podstawowe informacje oraz zachętę do szerszego poznania tematyki podając ciekawostki związane z astronomią.
 
-Wszystkie elementy modelu Układu Słonecznego zostaną opatrzone informacją o stronie internetowej projektu. Strona będzie utrzymywana przez miasto Tczew, zawierać będzie informacje o planecie, ciekawostki oraz odnośniki do dodatkowych informacji związanych z tematyką. Wykonanie strony nie wchodzi w zakres projektu Budżetu Obywatelskiego.
-
+Wszystkie elementy modelu Układu Słonecznego zostaną opatrzone informacją o stronie internetowej projektu. Strona będzie utrzymywana przez miasto Tczew, zawierać będzie informacje o planecie, ciekawostki oraz odnośniki do dodatkowych informacji związanych z tematyką. Wykonanie strony jest niezależnym projektem.
 
 Układ ścieżki dydaktycznej na mapie: https://www.google.com/maps/d/viewer?mid=1y2hr-axV_vXoagp0V3W5TYJvmRDBluPA&ll=54.083777174738806%2C18.80712214999994&z=15
 

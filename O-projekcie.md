@@ -36,7 +36,7 @@ Szersze informacje zostały opisane na stronie [Opis ścieżki dydaktycznej](htt
 
 ## Projekt edukacyjny
 
-Projekt edukacyjny obejmować będzie coroczny szkolny konkurs polegający na stworzeniu opowiadania, którego akcja przebiega na wybranej planecie. Udział w konkursie będą mogły brać uczniowie szkół.
+Projekt edukacyjny obejmować będzie coroczny szkolny konkurs polegający na stworzeniu opowiadania, którego akcja przebiega na wybranej planecie. Udział w konkursie będą mogli brać uczniowie szkół.
 
 Opowiadania będą publikowane na stronie internetowej. 
 
